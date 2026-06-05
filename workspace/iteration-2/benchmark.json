@@ -1,0 +1,62 @@
+{
+  "benchmark_name": "official-doc-format iteration-2",
+  "summary": {
+    "with_skill": {
+      "passed": 30,
+      "total": 30,
+      "time_avg": 0,
+      "tokens_avg": 0,
+      "pass_rate": 100.0
+    },
+    "without_skill": {
+      "passed": 15,
+      "total": 30,
+      "time_avg": 0,
+      "tokens_avg": 0,
+      "pass_rate": 50.0
+    }
+  },
+  "per_eval": [
+    {
+      "eval_name": "eval-1-from-scratch",
+      "with_skill": {
+        "passed": 10,
+        "total": 10,
+        "pass_rate": 100.0
+      },
+      "without_skill": {
+        "passed": 4,
+        "total": 10,
+        "pass_rate": 40.0
+      }
+    },
+    {
+      "eval_name": "eval-2-adjust-docx",
+      "with_skill": {
+        "passed": 9,
+        "total": 9,
+        "pass_rate": 100.0
+      },
+      "without_skill": {
+        "passed": 6,
+        "total": 9,
+        "pass_rate": 66.7
+      }
+    },
+    {
+      "eval_name": "eval-3-text-to-doc",
+      "with_skill": {
+        "passed": 11,
+        "total": 11,
+        "pass_rate": 100.0
+      },
+      "without_skill": {
+        "passed": 5,
+        "total": 11,
+        "pass_rate": 45.5
+      }
+    }
+  ],
+  "timestamp": "2026-06-05",
+  "note": "with_skill uses GB/T 9704-2012 skill; without_skill is baseline"
+}

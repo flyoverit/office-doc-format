@@ -1,0 +1,56 @@
+﻿<?xml version='1.0' encoding='UTF-8'?>
+<w:ftr xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml" xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing" mc:Ignorable="w14 w15 wp14">
+  <w:p w14:paraId="5379B48E">
+    <w:pPr>
+      <w:jc w:val="center" />
+    </w:pPr>
+    <w:r>
+      <w:rPr>
+        <w:rFonts w:ascii="仿宋" w:hAnsi="仿宋" w:eastAsia="仿宋" w:cs="仿宋" />
+        <w:sz w:val="18" />
+        <w:szCs w:val="18" />
+      </w:rPr>
+      <w:t xml:space="preserve">- </w:t>
+    </w:r>
+    <w:r>
+      <w:rPr>
+        <w:rFonts w:ascii="仿宋" w:hAnsi="仿宋" w:eastAsia="仿宋" w:cs="仿宋" />
+        <w:sz w:val="18" />
+        <w:szCs w:val="18" />
+      </w:rPr>
+      <w:fldChar w:fldCharType="begin" />
+    </w:r>
+    <w:r>
+      <w:rPr>
+        <w:rFonts w:ascii="仿宋" w:hAnsi="仿宋" w:eastAsia="仿宋" w:cs="仿宋" />
+        <w:sz w:val="18" />
+        <w:szCs w:val="18" />
+      </w:rPr>
+      <w:instrText xml:space="preserve">PAGE</w:instrText>
+    </w:r>
+    <w:r>
+      <w:rPr>
+        <w:rFonts w:ascii="仿宋" w:hAnsi="仿宋" w:eastAsia="仿宋" w:cs="仿宋" />
+        <w:sz w:val="18" />
+        <w:szCs w:val="18" />
+      </w:rPr>
+      <w:fldChar w:fldCharType="separate" />
+    </w:r>
+    <w:r>
+      <w:rPr>
+        <w:rFonts w:ascii="仿宋" w:hAnsi="仿宋" w:eastAsia="仿宋" w:cs="仿宋" />
+        <w:sz w:val="18" />
+        <w:szCs w:val="18" />
+      </w:rPr>
+      <w:fldChar w:fldCharType="end" />
+    </w:r>
+    <w:r>
+      <w:rPr>
+        <w:rFonts w:ascii="仿宋" w:hAnsi="仿宋" w:eastAsia="仿宋" w:cs="仿宋" />
+        <w:sz w:val="18" />
+        <w:szCs w:val="18" />
+      </w:rPr>
+      <w:t xml:space="preserve"> -</w:t>
+    </w:r>
+  </w:p>
+</w:ftr>

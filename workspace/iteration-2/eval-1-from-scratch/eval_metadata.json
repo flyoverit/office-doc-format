@@ -1,0 +1,17 @@
+{
+  "eval_id": 1,
+  "eval_name": "from-scratch",
+  "prompt": "我需要生成一份正式公文。关于公司数字化转型的通知，发给各部门。正文内容如下：\n\n一、总体目标\n通过三年时间，完成公司全面数字化转型。\n1.1 第一阶段\n完成基础设施升级。\n1.2 第二阶段\n实现核心业务系统上云。\n\n二、工作要求\n各部门需在2026年6月底前提交数字化转型方案。\n\n请按照公文格式生成docx文件，标题为\"关于全面推进数字化转型工作的通知\"，落款为\"XX集团有限公司\"，日期为2026年6月5日。",
+  "assertions": [
+    {"name": "page_setup_a4", "description": "页面设置为A4纸张"},
+    {"name": "page_margins_correct", "description": "页边距符合公文标准（上3.7cm、下3.5cm、左2.8cm、右2.6cm）"},
+    {"name": "title_font_correct", "description": "标题字体为宋体/小标宋，二号(22pt)"},
+    {"name": "body_font_correct", "description": "正文字体为仿宋_GB2312，三号(16pt)"},
+    {"name": "h1_font_correct", "description": "一级标题为黑体三号"},
+    {"name": "h2_font_correct", "description": "二级标题为楷体_GB2312三号"},
+    {"name": "line_spacing_28pt", "description": "行距为固定值28磅"},
+    {"name": "first_line_indent", "description": "正文首行缩进2字符"},
+    {"name": "has_page_number", "description": "有页码"},
+    {"name": "output_docx", "description": "输出为docx文件"}
+  ]
+}

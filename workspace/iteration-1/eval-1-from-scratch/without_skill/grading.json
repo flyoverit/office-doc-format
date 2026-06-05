@@ -1,0 +1,56 @@
+{
+  "eval_name": "eval-1-from-scratch",
+  "variant": "without_skill",
+  "assertions": [
+    {
+      "text": "page_setup_a4",
+      "passed": true,
+      "evidence": "found"
+    },
+    {
+      "text": "page_margins_correct",
+      "passed": true,
+      "evidence": "found"
+    },
+    {
+      "text": "title_font_correct",
+      "passed": false,
+      "evidence": "not found"
+    },
+    {
+      "text": "body_font_correct",
+      "passed": false,
+      "evidence": "not found"
+    },
+    {
+      "text": "h1_font_correct",
+      "passed": false,
+      "evidence": "not found"
+    },
+    {
+      "text": "h2_font_correct",
+      "passed": false,
+      "evidence": "not found"
+    },
+    {
+      "text": "line_spacing_28pt",
+      "passed": true,
+      "evidence": "found"
+    },
+    {
+      "text": "first_line_indent",
+      "passed": true,
+      "evidence": "found"
+    },
+    {
+      "text": "has_page_number",
+      "passed": false,
+      "evidence": "not found"
+    },
+    {
+      "text": "output_docx",
+      "passed": true,
+      "evidence": "found"
+    }
+  ]
+}

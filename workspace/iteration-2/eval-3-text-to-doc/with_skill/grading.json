@@ -1,0 +1,61 @@
+{
+  "eval_name": "eval-3-text-to-doc",
+  "variant": "with_skill",
+  "assertions": [
+    {
+      "text": "page_setup_a4",
+      "passed": true,
+      "evidence": "found"
+    },
+    {
+      "text": "page_margins_correct",
+      "passed": true,
+      "evidence": "found"
+    },
+    {
+      "text": "title_font_correct",
+      "passed": true,
+      "evidence": "found"
+    },
+    {
+      "text": "body_font_correct",
+      "passed": true,
+      "evidence": "found"
+    },
+    {
+      "text": "h1_font_correct",
+      "passed": true,
+      "evidence": "found"
+    },
+    {
+      "text": "h2_font_correct",
+      "passed": true,
+      "evidence": "found"
+    },
+    {
+      "text": "h3_with_parentheses",
+      "passed": true,
+      "evidence": "found"
+    },
+    {
+      "text": "line_spacing_28pt",
+      "passed": true,
+      "evidence": "found"
+    },
+    {
+      "text": "first_line_indent",
+      "passed": true,
+      "evidence": "found"
+    },
+    {
+      "text": "has_signature_date",
+      "passed": true,
+      "evidence": "found"
+    },
+    {
+      "text": "output_docx",
+      "passed": true,
+      "evidence": "found"
+    }
+  ]
+}

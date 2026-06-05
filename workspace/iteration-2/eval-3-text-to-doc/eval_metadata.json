@@ -1,0 +1,18 @@
+{
+  "eval_id": 3,
+  "eval_name": "text-to-doc",
+  "prompt": "给我把这个文档改成公文格式。\n\n关于2026年度安全生产工作的报告\n\n一、总体情况\n2026年上半年，公司安全生产形势总体平稳。\n1.1 事故指标\n未发生重大安全生产事故。\n1.2 隐患排查\n共排查隐患127项，整改完成率98%。\n\n二、主要工作\n（一）制度建设\n修订完善安全管理制度15项。\n（二）培训教育\n组织安全培训23场，覆盖3420人次。\n\n三、存在问题\n部分基层单位安全意识仍需加强。\n\n四、下一步计划\n持续推进安全生产标准化建设。\n\n落款：XX集团有限公司\n日期：2026年6月5日",
+  "assertions": [
+    {"name": "page_setup_a4", "description": "页面设置为A4纸张"},
+    {"name": "page_margins_correct", "description": "页边距符合公文标准"},
+    {"name": "title_font_correct", "description": "标题字体为宋体/小标宋，二号(22pt)"},
+    {"name": "body_font_correct", "description": "正文字体为仿宋_GB2312三号"},
+    {"name": "h1_font_correct", "description": "一级标题为黑体三号"},
+    {"name": "h2_font_correct", "description": "二级标题为楷体_GB2312三号"},
+    {"name": "h3_with_parentheses", "description": "带括号标题（一）（二）格式正确"},
+    {"name": "line_spacing_28pt", "description": "行距为固定值28磅"},
+    {"name": "first_line_indent", "description": "正文首行缩进2字符"},
+    {"name": "has_signature_date", "description": "包含落款单位和日期"},
+    {"name": "output_docx", "description": "输出为docx文件"}
+  ]
+}
